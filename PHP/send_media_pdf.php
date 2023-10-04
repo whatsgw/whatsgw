@@ -6,7 +6,7 @@ $curl = curl_init();
 $data = file_get_contents('sample.pdf');
 $mediaBody = base64_encode($data);
 
-$postfields = "apikey=SUA_APIKEY_AQUI&phone_number=5511999999999&contact_phone_number=5511988888888&message_custom_id=mysoftwareid&message_type=image&message_body_mimetype=application/pdf&message_body_filename=sample.pdf&message_caption=hello caption&message_body=".$mediaBody;
+$postfields = "apikey=SUA_APIKEY_AQUI&phone_number=5511999999999&contact_phone_number=5511988888888&message_custom_id=mysoftwareid&message_type=document&message_body_mimetype=application/pdf&message_body_filename=sample.pdf&message_caption=hello caption&message_body=".$mediaBody;
 
 $postfields=stripslashes($postfields);
 
